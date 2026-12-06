@@ -1,0 +1,7 @@
+{
+ "rules": {
+  ".read": false, ".write": false,
+  "app": {".read":"auth != null && auth.uid === 'PASTE_ADMIN_UID_HERE'",".write":"auth != null && auth.uid === 'PASTE_ADMIN_UID_HERE'"},
+  "releases": {".read":"auth != null && auth.uid === 'PASTE_ADMIN_UID_HERE'",".write":"auth != null && auth.uid === 'PASTE_ADMIN_UID_HERE'"}
+ }
+}
